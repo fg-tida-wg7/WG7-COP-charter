@@ -3,7 +3,7 @@
 A template for writing an **FG-TIDA Working Group charter** and publishing it as a modern web page and a print-ready PDF — all from a single source file.
 
 See it live:
-📄 [Web page](https://fg-tida.github.io/wg-charter-template/) · 📑 [PDF](https://fg-tida.github.io/wg-charter-template/wg-charter.pdf)
+📄 [Web page](https://fg-tida-wg7.github.io/WG7-COP-charter/) · 📑 [PDF](https://fg-tida-wg7.github.io/WG7-COP-charter/wg-charter.pdf).
 
 ## Quick start
 
